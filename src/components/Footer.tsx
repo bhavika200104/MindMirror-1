@@ -1,6 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Home, Journal, Insights, User } from 'lucide-react';
+// 'Insights' and 'Journal' are not named exports in this lucide-react version.
+// Use available icons instead (Notebook for Journal, ChartPie for Insights).
+import { Home, Notebook, ChartPie, User } from 'lucide-react';
 
 const Footer: React.FC = () => {
     return (
@@ -11,11 +13,11 @@ const Footer: React.FC = () => {
                     <span className="text-sm">Home</span>
                 </Link>
                 <Link to="/journal" className="flex flex-col items-center">
-                    <Journal className="h-6 w-6 text-gray-600" />
+                    <Notebook className="h-6 w-6 text-gray-600" />
                     <span className="text-sm">Journal</span>
                 </Link>
                 <Link to="/insights" className="flex flex-col items-center">
-                    <Insights className="h-6 w-6 text-gray-600" />
+                    <ChartPie className="h-6 w-6 text-gray-600" />
                     <span className="text-sm">Insights</span>
                 </Link>
                 <Link to="/profile" className="flex flex-col items-center">

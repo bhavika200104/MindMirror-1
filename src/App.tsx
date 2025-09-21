@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter as Router, Route, Switch } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Home from './pages/Home';
 import JournalPage from './pages/JournalPage';
 import MeditationPage from './pages/MeditationPage';
@@ -13,12 +13,12 @@ const App: React.FC = () => {
       <div className="flex flex-col min-h-screen">
         <Header />
         <main className="flex-grow">
-          <Switch>
-            <Route path="/" exact component={Home} />
-            <Route path="/journal" component={JournalPage} />
-            <Route path="/meditation" component={MeditationPage} />
-            <Route path="/resources" component={ResourcesPage} />
-          </Switch>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/journal" element={<JournalPage />} />
+            <Route path="/meditation" element={<MeditationPage />} />
+            <Route path="/resources" element={<ResourcesPage />} />
+          </Routes>
         </main>
         <Footer />
       </div>
